@@ -4,82 +4,142 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
 <title>Munnar stays and plan, 16–18 Feb 2027</title>
 <style>
-:root{--bg:#fafaf7;--fg:#1d2321;--muted:#5d6762;--card:#fff;--line:#dfe4de;--accent:#1f6b4a;--accent-fg:#fff;--ok:#1b7a43;--okbg:#e2f4e8;--warn:#8a5a00;--warnbg:#fdf0d4;--bad:#a32b2b;--badbg:#fbe3e3;--callout:#fff6dc;--calloutline:#e9c766}
-@media (prefers-color-scheme:dark){:root{--bg:#121614;--fg:#e8ece9;--muted:#9aa59f;--card:#1b211e;--line:#2c3631;--accent:#5fc596;--accent-fg:#0d1511;--ok:#6fd49a;--okbg:#17301f;--warn:#f0c15a;--warnbg:#38290c;--bad:#f08a8a;--badbg:#3a1a1a;--callout:#2d2610;--calloutline:#6b5a1c}}
+:root{color-scheme:light dark;--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display",Inter,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+--bg:#f5f5f7;--panel:#fff;--soft:#f6f7f8;--fg:#1d1d1f;--muted:#5b5b62;--line:#e4e5e9;--accent:#2e6b4c;--accent-soft:#e8f2ec;--accent-fg:#fff;--earth:#7a5a2e;--sand:#f8f1e3;--sandline:#e6d6b0;--hover:#f0f6f2;
+--ok:#1d6a3c;--okbg:#e1f3e7;--warn:#7a4f00;--warnbg:#fcefd2;--bad:#9a2a2a;--badbg:#fbe6e4;
+--shadow:0 1px 2px rgba(20,30,25,.04),0 10px 32px rgba(20,30,25,.07);--shadow-sm:0 1px 2px rgba(20,30,25,.06),0 2px 8px rgba(20,30,25,.04);--r:20px}
+@media (prefers-color-scheme:dark){:root{--bg:#0c0e0d;--panel:#161917;--soft:#1c201e;--fg:#f2f3f2;--muted:#a3aaa6;--line:#2a2f2c;--accent:#74d3a0;--accent-soft:#1b2d23;--accent-fg:#0a1410;--earth:#dcbc7e;--sand:#2a2415;--sandline:#5b4b23;--hover:#1e2822;
+--ok:#78d9a2;--okbg:#17301f;--warn:#f0c15a;--warnbg:#38290c;--bad:#f59a9a;--badbg:#3c1c1c;--shadow:0 1px 2px rgba(0,0,0,.4),0 10px 32px rgba(0,0,0,.35);--shadow-sm:0 1px 2px rgba(0,0,0,.4)}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:1100px;margin:0 auto;padding:20px 16px 48px}
-h1{font-size:1.8rem;margin:.2em 0 .1em}
-h2{font-size:1.35rem;margin:2em 0 .5em;padding-bottom:.25em;border-bottom:1px solid var(--line)}
-h3{font-size:1.1rem;margin:1.4em 0 .4em}
-a{color:var(--accent)}
-.meta{color:var(--muted);margin:0 0 1em}
-.caption{color:var(--muted);font-size:.92rem;margin:.2em 0 .8em}
-.callout{background:var(--callout);border:1px solid var(--calloutline);border-radius:10px;padding:12px 16px;margin:1em 0}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:.7em 0}
-.card h3{margin:.1em 0 .3em}
-.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:.5em 0 1em}
-.seg{display:flex;flex-wrap:wrap;gap:6px}
-.seg button{font:inherit;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
-label.sort{display:flex;flex-direction:column;font-size:.85rem;color:var(--muted);gap:2px}
-select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
-.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
-table{border-collapse:collapse;width:100%}
-table.stays{min-width:860px}
-td.price{white-space:nowrap}
-col.c-stay{width:22%}col.c-area{width:17%}col.c-price{width:13%}col.c-status{width:11%}col.c-web{width:16%}col.c-contact{width:21%}
-th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:.94rem}
-th{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
-tr:last-child td{border-bottom:0}
-.note{display:block;color:var(--muted);font-size:.85rem}
-.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.82rem;font-weight:600;white-space:nowrap}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 var(--font);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.pattern{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='170'%3E%3Cg fill='%232e6b4c' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='12' letter-spacing='3'%3E%3Ctext x='12' y='44' transform='rotate(-14 12 44)'%3EHODGY HODGY%3C/text%3E%3Ctext x='142' y='128' transform='rotate(-14 142 128)'%3EHODGY HODGY%3C/text%3E%3C/g%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){.pattern{opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='170'%3E%3Cg fill='%2374d3a0' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='12' letter-spacing='3'%3E%3Ctext x='12' y='44' transform='rotate(-14 12 44)'%3EHODGY HODGY%3C/text%3E%3Ctext x='142' y='128' transform='rotate(-14 142 128)'%3EHODGY HODGY%3C/text%3E%3C/g%3E%3C/svg%3E")}}
+.edge{position:fixed;top:0;bottom:0;width:22px;display:none;align-items:center;justify-content:center;writing-mode:vertical-rl;font:700 11px/1 var(--font);letter-spacing:.5em;color:var(--accent);opacity:.3;white-space:nowrap;overflow:hidden;pointer-events:none;user-select:none;z-index:0}
+.edge-l{left:6px;transform:rotate(180deg)}.edge-r{right:6px}
+@media (min-width:1200px){.edge{display:flex}}
+.deco{position:fixed;pointer-events:none;z-index:0;opacity:.2;color:var(--accent)}
+.deco svg{display:block;width:100%;height:auto}
+.d1{left:44px;top:110px;width:64px}.d2{right:44px;top:290px;width:68px}.d3{left:40px;bottom:80px;width:72px}.d4{right:42px;bottom:230px;width:72px}.d5{display:none}
+@media (max-width:1259px){.deco{display:none}}
+.deco-strip{display:none;justify-content:center;align-items:center;gap:30px;margin:2em 0 0;opacity:.35;color:var(--accent);pointer-events:none;position:relative;z-index:1}
+.deco-strip svg{width:46px;height:auto}
+@media (max-width:1259px){.deco-strip{display:flex}}
+main{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:40px 20px 56px}
+.panel{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:40px 40px 46px;margin:0 0 28px}
+.panel::after{content:"HODGY HODGY";position:absolute;right:20px;bottom:14px;font:700 9px/1 var(--font);letter-spacing:.3em;color:var(--accent);opacity:.4;transform:rotate(-3deg);pointer-events:none;user-select:none}
+.hero{overflow:hidden;background:linear-gradient(180deg,var(--panel) 0%,var(--panel) 55%,var(--accent-soft) 160%);padding-top:34px}
+.hero::before{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,var(--accent-soft) 0%,transparent 70%);opacity:.9;pointer-events:none}
+.hero>*{position:relative}
+.hh-badge{display:inline-block;transform:rotate(-6deg);background:#f3c75a;color:#3b2a00;font-weight:800;font-size:.8rem;letter-spacing:.16em;padding:6px 14px;border-radius:10px 4px 10px 4px;border:1.5px dashed #a67b0b;box-shadow:0 2px 0 rgba(0,0,0,.12);margin:0 0 14px;transition:transform .25s ease}
+.hh-badge:hover{transform:rotate(-2deg) scale(1.04)}
+h1{font-size:clamp(2.1rem,5.2vw,3.4rem);line-height:1.05;letter-spacing:-.03em;font-weight:700;margin:.1em 0 .25em}
+h2{font-size:clamp(1.55rem,3vw,2rem);line-height:1.15;letter-spacing:-.02em;font-weight:700;margin:0 0 .5em}
+h3{font-size:1.12rem;letter-spacing:-.005em;font-weight:650;margin:1.8em 0 .5em}
+p{margin:.6em 0}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px;transition:color .2s ease,text-decoration-color .2s ease}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+section[id]{scroll-margin-top:20px}
+.meta{color:var(--muted);font-size:1.08rem;margin:0 0 1.2em}
+.caption{color:var(--muted);font-size:.95rem;margin:.2em 0 1.1em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 1.4em}
+.toc a{font-size:.9rem;font-weight:500;text-decoration:none;color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:var(--panel);transition:background .2s ease,border-color .2s ease,transform .2s ease,color .2s ease}
+.toc a:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.callout{background:var(--sand);border:1px solid var(--sandline);border-radius:16px;padding:16px 20px;margin:0}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin:14px 0;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-color:var(--accent)}
+.card h3{margin:0 0 .35em}
+#recommendation .card:first-of-type{background:var(--accent-soft);border-color:var(--accent)}
+.controls{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin:0 0 18px}
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;background:var(--soft);border:1px solid var(--line);border-radius:18px}
+.seg button,.mchip button{font:inherit;font-size:.93rem;font-weight:500;padding:7px 16px;min-height:36px;border:0;border-radius:14px;background:transparent;color:var(--fg);cursor:pointer;transition:background .2s ease,color .2s ease,transform .15s ease,box-shadow .2s ease}
+.seg button:hover,.mchip button:hover{background:var(--accent-soft);color:var(--accent)}
+.seg button:active,.mchip button:active{transform:scale(.97)}
+.seg button[aria-pressed=true],.mchip button[aria-pressed=true]{background:var(--accent);color:var(--accent-fg);box-shadow:var(--shadow-sm)}
+label.sort{display:flex;flex-direction:column;font-size:.8rem;font-weight:500;color:var(--muted);gap:4px}
+select{font:inherit;font-size:.95rem;color:var(--fg);padding:8px 34px 8px 14px;min-height:40px;border:1px solid var(--line);border-radius:12px;background-color:var(--soft);-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23888' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;cursor:pointer;transition:border-color .2s ease,box-shadow .2s ease}
+select:hover{border-color:var(--accent)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+table{border-collapse:separate;border-spacing:0;width:100%}
+table.stays{min-width:900px;table-layout:fixed}
+table.stays td a{overflow-wrap:anywhere;font-size:.88rem}
+col.c-stay{width:19%}col.c-area{width:13%}col.c-price{width:11%}col.c-status{width:9%}col.c-web{width:21%}col.c-contact{width:27%}
+th,td{text-align:left;padding:14px 14px;border-bottom:1px solid var(--line);vertical-align:top;font-size:.93rem;line-height:1.45}
+th{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);background:var(--soft);padding-top:12px;padding-bottom:12px}
+tbody td{transition:background .2s ease}
+tbody tr:hover td{background:var(--hover)}
+tbody tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600}
+td.price{font-variant-numeric:tabular-nums}
+.note{display:block;color:var(--muted);font-size:.82rem;font-weight:400;margin-top:2px}
+.pill{display:inline-block;padding:3px 11px;border-radius:999px;font-size:.78rem;font-weight:600;white-space:nowrap}
 .pill.open{background:var(--okbg);color:var(--ok)}.pill.limited{background:var(--warnbg);color:var(--warn)}.pill.sold{background:var(--badbg);color:var(--bad)}
-.c div{white-space:nowrap}
-ul{padding-left:1.2em}li{margin:.3em 0}
-.day{display:grid;grid-template-columns:130px 1fr;gap:4px 12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.c,.c div{overflow-wrap:anywhere;min-width:0}
+ul{padding-left:1.25em;margin:.8em 0}li{margin:.45em 0}
+li::marker{color:var(--accent)}
+.mapchips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.mchip{display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:4px 4px 8px;border:1px solid var(--line);border-radius:18px;background:var(--soft);transition:border-color .2s ease,box-shadow .2s ease}
+.mchip:hover{border-color:var(--accent);box-shadow:var(--shadow-sm)}
+.mchip a{font-size:.74rem;padding:0 14px;color:var(--muted)}
+.mchip a:hover{color:var(--accent)}
+.mapframe{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--soft);box-shadow:var(--shadow-sm)}
+.mapframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.day{display:grid;grid-template-columns:140px 1fr;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
 .day:last-child{border-bottom:0}
-.lead{color:var(--muted);font-size:.9rem}
-@media(max-width:560px){.day{grid-template-columns:1fr}}
-@media(max-width:720px){
-main{padding:16px 14px 40px}
-h1{font-size:1.5rem}
+.lead{color:var(--muted);font-size:.9rem;font-weight:500}
+footer{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:.92rem;padding:4px 8px 0}
+footer>span:first-child{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 16px;box-shadow:var(--shadow-sm)}
+.stamp{display:inline-block;transform:rotate(-5deg);border:1.5px solid var(--accent);color:var(--accent);border-radius:8px;padding:3px 10px;font-weight:800;font-size:.7rem;letter-spacing:.18em;opacity:.7}
+@media (max-width:720px){
+body{font-size:16px}
+main{padding:20px 12px 40px}
+.panel{padding:24px 20px 38px;margin-bottom:18px;border-radius:18px}
+.panel::after{right:14px;bottom:12px}
+.hero{padding-top:24px}
+.card{padding:16px 18px}
+.controls{flex-direction:column;align-items:stretch;gap:12px}
+.seg{display:grid;grid-template-columns:1fr 1fr}.seg button{padding:8px 10px}
+label.sort{flex-direction:row;align-items:center;gap:10px}
+label.sort select{flex:1}
 .tw.cards{overflow:visible;border:0;background:transparent;border-radius:0}
 table.cards,table.cards tbody,table.cards tr,table.cards td{display:block;width:100%;min-width:0}
 table.cards thead{display:none}
-table.cards tr{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:0 0 10px;padding:10px 14px}
-table.cards td{border:0;padding:4px 0;display:block}
-table.cards td::before{content:attr(data-label);display:block;font-size:.72rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);padding-top:.25em}
-table.cards td:first-child{display:block;font-weight:600;font-size:1.05rem;padding-bottom:6px;margin-bottom:4px;border-bottom:1px solid var(--line)}
+table.cards tr{background:var(--soft);border:1px solid var(--line);border-radius:16px;margin:0 0 12px;padding:14px 16px;transition:border-color .2s ease,box-shadow .2s ease}
+table.cards tr:hover{border-color:var(--accent);box-shadow:var(--shadow-sm)}
+table.cards tbody tr:hover td{background:transparent}
+table.cards td{border:0;padding:5px 0;display:block}
+table.cards td::before{content:attr(data-label);display:block;font-size:.7rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-top:.2em}
+table.cards td:first-child{font-size:1.05rem;padding-bottom:8px;margin-bottom:4px;border-bottom:1px solid var(--line)}
 table.cards td:first-child::before{display:none}
 table.cards td.empty{display:none}
-.controls{flex-direction:column;align-items:stretch;gap:10px}
-.c,.c div{white-space:normal!important;overflow-wrap:anywhere;min-width:0}
-table.cards td>*{min-width:0}
-table.cards td .pill{justify-self:start}
-label.sort{flex-direction:row;align-items:center;gap:8px}
+.c,.c div{white-space:normal!important}
+.mapchips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mchip{border-radius:16px}
+.mchip button{width:100%;text-align:left;padding:7px 12px}
+.mchip a{padding:0 12px}
+.mapframe{aspect-ratio:4/3}
+.day{grid-template-columns:1fr;gap:2px;padding:12px 0}
 }
-.deco-strip{display:none;justify-content:center;align-items:center;gap:34px;margin:2.2em 0 0;opacity:.28;color:var(--accent);pointer-events:none}
-.deco-strip svg{width:52px;height:auto}
-@media (max-width:1259px){.deco-strip{display:flex}}
-.toc{display:flex;flex-wrap:wrap;gap:6px 8px;margin:.6em 0 1em}
-.toc a{font-size:.88rem;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 11px;background:var(--card)}
-
-.deco{position:fixed;pointer-events:none;z-index:0;opacity:.13;color:var(--accent)}
-.deco svg{display:block;width:100%;height:auto}
-.d1{left:6px;top:120px;width:76px}.d2{right:6px;top:300px;width:84px}.d3{left:6px;bottom:90px;width:80px}.d4{right:6px;bottom:260px;width:80px}.d5{display:none}
-@media (prefers-color-scheme:dark){.deco{opacity:.16}}
-@media (max-width:1259px){.deco{display:none}}
-main{position:relative;z-index:1}
-.hh-badge{display:inline-block;transform:rotate(-8deg);background:#f6c445;color:#3b2a00;font-weight:800;font-family:"Comic Sans MS","Trebuchet MS",system-ui,sans-serif;font-size:1rem;letter-spacing:.02em;padding:6px 14px;border-radius:12px 4px 12px 4px;border:2px dashed #b8860b;box-shadow:0 2px 0 rgba(0,0,0,.12);margin:4px 0 6px}
-footer{margin-top:2.5em;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:1em}
+@media (max-width:360px){.mapchips{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.card:hover,.toc a:hover,.hh-badge:hover{transform:none}}
 </style>
 </head>
 <body>
-<div class="deco d1" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 54C14 30 30 12 56 8c-2 26-18 44-46 46z"/><path d="M12 52C26 40 38 28 52 12"/></svg></div><div class="deco d2" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 26h36v14a14 14 0 0 1-14 14H24A14 14 0 0 1 10 40z"/><path d="M46 30h6a6 6 0 0 1 0 12h-6"/><path d="M6 58h44"/><path d="M22 18c-3-4 3-6 0-11M34 18c-3-4 3-6 0-11"/></svg></div><div class="deco d3" aria-hidden="true"><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 44V26c0-8 6-14 14-14h26c6 0 10 4 12 10l6 14v8H8z"/><path d="M26 12v14H8M44 12v14H26M60 26H44"/><circle cx="20" cy="48" r="7"/><circle cx="58" cy="48" r="7"/><circle cx="70" cy="20" r="2" fill="currentColor"/></svg></div><div class="deco d4" aria-hidden="true"><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 52V34c0-12 10-22 24-22h10c12 0 20 8 20 18v8c0 4-2 6-5 6-2 0-4-2-4-5v-3"/><path d="M48 36c-8 2-12 10-10 20"/><path d="M22 40c-6 0-10-6-8-12 2-6 10-8 14-4"/><path d="M22 52v6M40 52v6M60 50v8"/><circle cx="56" cy="26" r="1.6" fill="currentColor"/></svg></div><div class="deco d5 mtn" aria-hidden="true"><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 50L30 12l14 20 10-12 38 30z"/><path d="M24 21l6 5 5-6"/></svg></div><main>
-<div class="hh-badge" aria-hidden="true">Hodgie Hodgie</div>
+<div class="pattern" aria-hidden="true"></div>
+<div class="edge edge-l" aria-hidden="true">HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY</div>
+<div class="edge edge-r" aria-hidden="true">HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY ✦ HODGY HODGY</div>
+<div class="deco d1" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 54C14 30 30 12 56 8c-2 26-18 44-46 46z"/><path d="M12 52C26 40 38 28 52 12"/></svg></div>
+<div class="deco d2" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 26h36v14a14 14 0 0 1-14 14H24A14 14 0 0 1 10 40z"/><path d="M46 30h6a6 6 0 0 1 0 12h-6"/><path d="M6 58h44"/><path d="M22 18c-3-4 3-6 0-11M34 18c-3-4 3-6 0-11"/></svg></div>
+<div class="deco d3" aria-hidden="true"><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 44V26c0-8 6-14 14-14h26c6 0 10 4 12 10l6 14v8H8z"/><path d="M26 12v14H8M44 12v14H26M60 26H44"/><circle cx="20" cy="48" r="7"/><circle cx="58" cy="48" r="7"/><circle cx="70" cy="20" r="2" fill="currentColor"/></svg></div>
+<div class="deco d4" aria-hidden="true"><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 52V34c0-12 10-22 24-22h10c12 0 20 8 20 18v8c0 4-2 6-5 6-2 0-4-2-4-5v-3"/><path d="M48 36c-8 2-12 10-10 20"/><path d="M22 40c-6 0-10-6-8-12 2-6 10-8 14-4"/><path d="M22 52v6M40 52v6M60 50v8"/><circle cx="56" cy="26" r="1.6" fill="currentColor"/></svg></div>
+<div class="deco d5 mtn" aria-hidden="true"><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 50L30 12l14 20 10-12 38 30z"/><path d="M24 21l6 5 5-6"/></svg></div>
+<main>
+<header class="panel hero">
+<div class="hh-badge" aria-hidden="true">HODGY HODGY</div>
 <h1>Munnar stays and plan</h1>
 <p class="meta">Tue 16 – Thu 18 Feb 2027 · 2 nights · 4 adults (A, N, M and R) · 2 rooms</p>
 
@@ -87,12 +147,14 @@ footer{margin-top:2.5em;color:var(--muted);font-size:.9rem;border-top:1px solid 
 <a href="#recommendation">Recommendation</a>
 <a href="#stays">All stays</a>
 <a href="#nearby">Nearby sights</a>
+<a href="#map">Map</a>
 <a href="#days">Day by day</a>
 <a href="#tips">Tips</a>
 </nav>
 <div class="callout"><strong>Book the stay soon.</strong> February is peak season in Munnar. Windermere, Lockhart Bungalow, Blackcherry and SpiceTree already show no rooms for these nights. Fragrant Nature has only 2 rooms left on 16 Feb, and Chandy's has 3, all different types.</div>
-
-<h2 id="recommendation">Recommendation</h2>
+</header>
+<section class="panel" id="recommendation">
+<h2>Recommendation</h2>
 <p>Parakkat Nature is the top pick for two matching rooms, and The Tall Trees is second.</p>
 <div class="card"><h3>1. Parakkat Nature</h3>
 <p>2nd Mile, Chithirapuram / Pallivasal. Its own booking engine shows several rooms of the same type free on both nights (2 Jungle Rooms and 5 Premium Rooms), so you can have two matching doubles. It's set among tea plantations, with trekking inside the property, and is rated 4.8 on Tripadvisor. £201 a night for 2 Jungle Rooms, with breakfast and GST included (£242 for 2 Premium Rooms). A Family Interconnected Club Suite could suit M and R if they'd like adjoining rooms. Before booking, ask whether the steep internal road mentioned in a January 2024 review affects the rooms you'd get.</p></div>
@@ -100,8 +162,9 @@ footer{margin-top:2.5em;color:var(--muted);font-size:.9rem;border-top:1px solid 
 <p>Bison Valley Road, Pothamedu, the same road as Tea Dale. 26 cottages in 66 acres of shola forest, rated 4.7 on Google from 2,352 reviews. About £164 a night for 2 cottages booked direct, or £212 on Booking.com. The number of rooms left isn't shown, and we haven't checked whether the cottages involve steps.</p></div>
 <div class="card"><h3>Also still open</h3>
 <p>M's pick, Tea Dale, is still taking bookings and is the cheapest, at £38–62 a night for two rooms.</p></div>
-
-<h2 id="stays">All candidate stays</h2>
+</section>
+<section class="panel" id="stays">
+<h2>All candidate stays</h2>
 <p class="caption">Price per night for two rooms, in pounds. Open means rooms were offered for these dates but the number left wasn't shown.</p>
 <div class="controls">
 <div class="seg" id="filters" role="group" aria-label="Filter by status"><button type="button" data-f="all" aria-pressed="true">All (14)</button><button type="button" data-f="open" aria-pressed="false">Open (7)</button><button type="button" data-f="limited" aria-pressed="false">Limited (3)</button><button type="button" data-f="sold" aria-pressed="false">Sold out (4)</button></div>
@@ -140,8 +203,9 @@ footer{margin-top:2.5em;color:var(--muted);font-size:.9rem;border-top:1px solid 
 <li>Chandy's Windy Woods: £128 is for one Super Deluxe. There's no second Super Deluxe, only suites at £250 and £282, so two matching doubles aren't possible.</li>
 <li>The sold-out stays have no price for these dates. Their websites and contacts aren't in our notes.</li>
 </ul>
-
-<h2 id="nearby">Nearby sights and activities</h2>
+</section>
+<section class="panel" id="nearby">
+<h2>Nearby sights and activities</h2>
 <p class="caption">Distances are by road from Munnar town (the bus stand), not from each stay, unless the row says otherwise. The sights sit on different roads out of town, so most need a short drive; walking is mainly on the estate roads around the stay.</p>
 <div class="tw cards"><table class="cards sights">
 <thead><tr><th>Place</th><th>Distance (from Munnar town)</th><th>Good to know</th></tr></thead>
@@ -173,8 +237,30 @@ footer{margin-top:2.5em;color:var(--muted);font-size:.9rem;border-top:1px solid 
 <li>Top Station is 36 km away, about 1¼ hours each way, and is a big viewpoint worth the drive.</li>
 </ul>
 <p>Eravikulam National Park will be closed. It shuts every February and March while the Nilgiri tahr have their young; in 2026 it was closed from 1 Feb to 1 April (<a href="https://www.thehindu.com/news/national/kerala/eravikulam-national-park-opens-for-tourists-on-april-1/article70803701.ece">The Hindu</a>).</p>
-
-<h2 id="days">Day by day, based at Parakkat</h2>
+</section>
+<section class="panel" id="map">
+<h2>Map</h2>
+<p class="caption">Pick a place to move the map. Each place also has its own link to open it in Google Maps. Distances on this page are measured from Munnar town.</p>
+<div class="mapchips" id="mapchips" role="group" aria-label="Choose a place on the map">
+<div class="mchip"><button type="button" data-q="Munnar town, Kerala" data-n="Munnar town" aria-pressed="true">Munnar town</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Munnar%20town%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open Munnar town in Google Maps">Open in Google Maps</a></div>
+<div class="mchip"><button type="button" data-q="Parakkat Nature Hotel &amp; Resorts, Munnar, Kerala" data-n="Parakkat Nature" aria-pressed="false">Parakkat Nature</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Parakkat%20Nature%20Hotel%20%26%20Resorts%2C%20Munnar%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open Parakkat Nature in Google Maps">Open in Google Maps</a></div>
+<div class="mchip"><button type="button" data-q="The Tall Trees Resort, Pothamedu, Munnar, Kerala" data-n="The Tall Trees" aria-pressed="false">The Tall Trees</button><a href="https://www.google.com/maps/search/?api=1&amp;query=The%20Tall%20Trees%20Resort%2C%20Pothamedu%2C%20Munnar%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open The Tall Trees in Google Maps">Open in Google Maps</a></div>
+<div class="mchip"><button type="button" data-q="Letchmi Hills, Munnar, Kerala" data-n="Letchmi Hills" aria-pressed="false">Letchmi Hills</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Letchmi%20Hills%2C%20Munnar%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open Letchmi Hills in Google Maps">Open in Google Maps</a></div>
+<div class="mchip"><button type="button" data-q="Kolukkumalai Tea Estate, Munnar, Kerala" data-n="Kolukkumalai" aria-pressed="false">Kolukkumalai</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Kolukkumalai%20Tea%20Estate%2C%20Munnar%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open Kolukkumalai in Google Maps">Open in Google Maps</a></div>
+<div class="mchip"><button type="button" data-q="Top Station, Munnar, Kerala" data-n="Top Station" aria-pressed="false">Top Station</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Top%20Station%2C%20Munnar%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open Top Station in Google Maps">Open in Google Maps</a></div>
+<div class="mchip"><button type="button" data-q="Mattupetty Dam, Munnar, Kerala" data-n="Mattupetty Dam" aria-pressed="false">Mattupetty Dam</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Mattupetty%20Dam%2C%20Munnar%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open Mattupetty Dam in Google Maps">Open in Google Maps</a></div>
+<div class="mchip"><button type="button" data-q="Echo Point, Munnar, Kerala" data-n="Echo Point" aria-pressed="false">Echo Point</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Echo%20Point%2C%20Munnar%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open Echo Point in Google Maps">Open in Google Maps</a></div>
+<div class="mchip"><button type="button" data-q="Attukad Waterfalls, Munnar, Kerala" data-n="Attukad Waterfalls" aria-pressed="false">Attukad Waterfalls</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Attukad%20Waterfalls%2C%20Munnar%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open Attukad Waterfalls in Google Maps">Open in Google Maps</a></div>
+<div class="mchip"><button type="button" data-q="Lockhart Tea Factory, Munnar, Kerala" data-n="Lockhart Tea Factory" aria-pressed="false">Lockhart Tea Factory</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Lockhart%20Tea%20Factory%2C%20Munnar%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open Lockhart Tea Factory in Google Maps">Open in Google Maps</a></div>
+<div class="mchip"><button type="button" data-q="Pothamedu View Point, Munnar, Kerala" data-n="Pothamedu View Point" aria-pressed="false">Pothamedu View Point</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Pothamedu%20View%20Point%2C%20Munnar%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open Pothamedu View Point in Google Maps">Open in Google Maps</a></div>
+<div class="mchip"><button type="button" data-q="KDHP Tea Museum, Munnar, Kerala" data-n="KDHP Tea Museum" aria-pressed="false">KDHP Tea Museum</button><a href="https://www.google.com/maps/search/?api=1&amp;query=KDHP%20Tea%20Museum%2C%20Munnar%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open KDHP Tea Museum in Google Maps">Open in Google Maps</a></div>
+<div class="mchip"><button type="button" data-q="Punarjani Traditional Village, Munnar, Kerala" data-n="Punarjani Traditional Village" aria-pressed="false">Punarjani Traditional Village</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Punarjani%20Traditional%20Village%2C%20Munnar%2C%20Kerala" target="_blank" rel="noopener noreferrer" aria-label="Open Punarjani Traditional Village in Google Maps">Open in Google Maps</a></div>
+</div>
+<p class="caption" id="maplabel" aria-live="polite">Showing: Munnar town</p>
+<div class="mapframe"><iframe id="mapframe" title="Google Map of the selected place near Munnar, Kerala" src="https://www.google.com/maps?q=Munnar%20town%2C%20Kerala&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+</section>
+<section class="panel" id="days">
+<h2>Day by day, based at Parakkat</h2>
 <h3>Tue 16 Feb · Drive up, then stretch your legs</h3>
 <div>
 <div class="day"><div class="lead">Morning</div><div><strong>Drive up from Kochi.</strong> About 130 km and 3.5–4.5 hours on winding roads, so stop for tea on the way.</div></div>
@@ -197,8 +283,9 @@ footer{margin-top:2.5em;color:var(--muted);font-size:.9rem;border-top:1px solid 
 <div class="day"><div class="lead">Afternoon</div><div><strong>Drive to Fort Kochi.</strong> Munnar to Kochi is about 4 hours, and Fort Kochi is a little further, so leave Munnar by early afternoon if you do a morning trek.</div></div>
 </div>
 <p>If you choose The Tall Trees instead, the three days stay the same. It's in Pothamedu, so on Day 1 swap the walk inside the Parakkat property for the trails in The Tall Trees' 66 acres of shola forest, and add sunset at Pothamedu View Point, about 1 km from Tea Dale on the same road.</p>
-
-<h2 id="tips">Tips to avoid scams and hassle</h2>
+</section>
+<section class="panel" id="tips">
+<h2>Tips to avoid scams and hassle</h2>
 <ul>
 <li>Tell the driver: no spice gardens, herbal gardens or shops unless you ask. Drivers get commission at these stops.</li>
 <li>Book the stay, trek and car in advance at agreed prices, with the car quote in writing, including tolls, parking and the driver's allowance.</li>
@@ -206,7 +293,11 @@ footer{margin-top:2.5em;color:var(--muted);font-size:.9rem;border-top:1px solid 
 <li>Pack a fleece: February evenings are about 10–14°C.</li>
 </ul>
 
-<footer>Prices checked 9 Dec 2026; nothing booked.</footer>
+<div class="deco-strip" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 54C14 30 30 12 56 8c-2 26-18 44-46 46z"/><path d="M12 52C26 40 38 28 52 12"/></svg><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 26h36v14a14 14 0 0 1-14 14H24A14 14 0 0 1 10 40z"/><path d="M46 30h6a6 6 0 0 1 0 12h-6"/><path d="M6 58h44"/><path d="M22 18c-3-4 3-6 0-11M34 18c-3-4 3-6 0-11"/></svg><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 44V26c0-8 6-14 14-14h26c6 0 10 4 12 10l6 14v8H8z"/><path d="M26 12v14H8M44 12v14H26M60 26H44"/><circle cx="20" cy="48" r="7"/><circle cx="58" cy="48" r="7"/><circle cx="70" cy="20" r="2" fill="currentColor"/></svg><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 52V34c0-12 10-22 24-22h10c12 0 20 8 20 18v8c0 4-2 6-5 6-2 0-4-2-4-5v-3"/><path d="M48 36c-8 2-12 10-10 20"/><path d="M22 40c-6 0-10-6-8-12 2-6 10-8 14-4"/><path d="M22 52v6M40 52v6M60 50v8"/><circle cx="56" cy="26" r="1.6" fill="currentColor"/></svg><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 50L30 12l14 20 10-12 38 30z"/><path d="M24 21l6 5 5-6"/></svg></div>
+</section>
+<footer>
+<span>Prices checked 9 Dec 2026; nothing booked.</span><span class="stamp" aria-hidden="true">HODGY HODGY</span>
+</footer>
 <div class="deco-strip" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 54C14 30 30 12 56 8c-2 26-18 44-46 46z"/><path d="M12 52C26 40 38 28 52 12"/></svg><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 26h36v14a14 14 0 0 1-14 14H24A14 14 0 0 1 10 40z"/><path d="M46 30h6a6 6 0 0 1 0 12h-6"/><path d="M6 58h44"/><path d="M22 18c-3-4 3-6 0-11M34 18c-3-4 3-6 0-11"/></svg><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 44V26c0-8 6-14 14-14h26c6 0 10 4 12 10l6 14v8H8z"/><path d="M26 12v14H8M44 12v14H26M60 26H44"/><circle cx="20" cy="48" r="7"/><circle cx="58" cy="48" r="7"/><circle cx="70" cy="20" r="2" fill="currentColor"/></svg><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 52V34c0-12 10-22 24-22h10c12 0 20 8 20 18v8c0 4-2 6-5 6-2 0-4-2-4-5v-3"/><path d="M48 36c-8 2-12 10-10 20"/><path d="M22 40c-6 0-10-6-8-12 2-6 10-8 14-4"/><path d="M22 52v6M40 52v6M60 50v8"/><circle cx="56" cy="26" r="1.6" fill="currentColor"/></svg><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 50L30 12l14 20 10-12 38 30z"/><path d="M24 21l6 5 5-6"/></svg></div>
 </main>
 <script>
@@ -251,6 +342,11 @@ function renderRows(){
 fEl.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;filter=b.getAttribute("data-f");renderFilters();renderRows()});
 sEl.addEventListener("change",function(){sort=sEl.value;renderRows()});
 renderFilters();renderRows();
+var mc=document.getElementById("mapchips"),mf=document.getElementById("mapframe"),ml=document.getElementById("maplabel");
+if(mc&&mf){mc.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+ mf.src="https://www.google.com/maps?q="+encodeURIComponent(b.getAttribute("data-q"))+"&output=embed";
+ mc.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+ if(ml)ml.textContent="Showing: "+b.getAttribute("data-n")})}
 })();
 </script>
 </body>
